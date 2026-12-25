@@ -85,7 +85,7 @@ export default function TherapyReportForm() {
     const fetchVideos = async () => {
       setIsLoading(true);
       try {
-        const AIRTABLE_API_KEY = 'patAsZcUxxbWni0tC.ceaf7a9af7556a89fc0b61139b22de1d7a0bfeaf1d4d24a23c7f7ec19738fab5';
+        const AIRTABLE_API_KEY = import.meta.env.VITE_AIRTABLE_API_KEY;
         const BASE_ID = 'appNw4xrdZ0FHXmLN';
         const TABLE_ID = 'tblCENUOHskmVW6x0';
         
